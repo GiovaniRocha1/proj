@@ -64,8 +64,9 @@ $categoryEmojis = [
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo $product ? htmlspecialchars($product['nome']) : 'Produto'; ?> | Loja virtual</title>
+    <title><?php echo $product ? htmlspecialchars($product['nome']) : 'Produto'; ?> | Feira da Lua</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/night-market.css">
 </head>
 <body class="item-detail-page">
     <div id="header-placeholder"></div>

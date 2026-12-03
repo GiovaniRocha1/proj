@@ -9,19 +9,20 @@ unset($_SESSION['flash_error'], $_SESSION['flash_success']);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Entrar | Online Store</title>
+    <title>Entrar | Feira da Lua</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/night-market.css">
 </head>
 <body>
     <main class="login-page">
         <section class="login-card" aria-labelledby="login-title">
-            <a class="login-brand" href="login.php" aria-label="Página de login da loja virtual">
-                <span class="brand-mark">S</span>
-                <span>Loja virtual</span>
+            <a class="login-brand" href="login.php" aria-label="Página de login da Feira da Lua">
+                <span class="brand-mark" aria-hidden="true">&#9790;</span>
+                <span>Feira da Lua</span>
             </a>
 
             <div class="login-heading">
-                <p class="login-eyebrow">Bem-vindo!</p>
+                <p class="login-eyebrow">A feira já está aberta</p>
                 <h1 id="login-title">Entrar em sua conta</h1>
                 <p>Informe suas credenciais para acessar sua conta.</p>
             </div>

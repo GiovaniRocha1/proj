@@ -8,19 +8,20 @@ unset($_SESSION['flash_error']);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Criar conta | Online Store</title>
+    <title>Criar conta | Feira da Lua</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/night-market.css">
 </head>
 <body>
     <main class="login-page register-page">
         <section class="login-card register-card" aria-labelledby="register-title">
-            <a class="login-brand" href="login.php" aria-label="Página de login da Online Store">
-                <span class="brand-mark">S</span>
-                <span>Online Store</span>
+            <a class="login-brand" href="login.php" aria-label="Página de login da Feira da Lua">
+                <span class="brand-mark" aria-hidden="true">&#9790;</span>
+                <span>Feira da Lua</span>
             </a>
 
             <div class="login-heading">
-                <p class="login-eyebrow">Faça parte da Online Store</p>
+                <p class="login-eyebrow">Faça parte da feira</p>
                 <h1 id="register-title">Crie sua conta</h1>
                 <p>Informe seus dados para começar a comprar.</p>
             </div>

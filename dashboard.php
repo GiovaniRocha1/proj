@@ -123,17 +123,32 @@ $categoryEmojis = [
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Loja virtual | Online Store</title>
+    <title>Feira da Lua | Achados de todo canto</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/night-market.css">
 </head>
 <body class="store-page">
     <div id="header-placeholder"></div>
 
     <main class="store-main">
+        <section class="night-market-banner" aria-labelledby="market-title">
+            <div class="night-market-copy">
+                <p class="night-market-eyebrow"><span aria-hidden="true">&#10022;</span> Um mercado aceso sob o céu da noite</p>
+                <h1 id="market-title">A feira acende.<br>O próximo achado é seu.</h1>
+                <p>Explore bancas cheias de novidades e encontre algo que merece ir pra casa com você.</p>
+            </div>
+            <div class="night-market-sign" aria-hidden="true">
+                <span class="market-moon">&#9790;</span>
+                <span class="market-sign-text">ABERTO<br><strong>ATÉ TARDE</strong></span>
+                <span class="market-sign-light"></span>
+            </div>
+            <div class="night-market-stars" aria-hidden="true">&#10022; <span>&#10023;</span> &#10022;</div>
+        </section>
 
         <section class="catalog" aria-labelledby="catalog-title">
             <div class="catalog-heading">
                 <div>
+                    <p class="catalog-eyebrow">Bancas da feira</p>
                     <h2 id="catalog-title">Anúncios recentes</h2>
                 </div>
                 <label class="sort-control">

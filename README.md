@@ -1,4 +1,6 @@
-# Online Store
+# Feira da Lua
+
+Uma feira virtual de descobertas, com clima de mercado noturno brasileiro.
 
 Run database setup and additive schema migrations from the project directory with PHP CLI:
 

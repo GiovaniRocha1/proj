@@ -22,7 +22,8 @@ if ($login === '' || $senha === '') {
 try {
     $pdo = database();
     $statement = $pdo->prepare(
-        'SELECT l.id, l.id_usuario, l.login, l.senha, u.nome, u.email, u.cidade, u.idade, u.tipo, u.telefone
+        'SELECT l.id, l.id_usuario, l.login, l.senha,
+                u.nome, u.email, u.cidade, u.idade, u.tipo, u.telefone
          FROM login l
          INNER JOIN usuario u ON u.id_usuario = l.id_usuario
          WHERE l.login = ?

@@ -41,8 +41,9 @@ $initials = substr($initials, 0, 2);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Minha conta | Online Store</title>
+    <title>Minha conta | Feira da Lua</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/night-market.css">
 </head>
 <body class="account-page">
     <div id="header-placeholder"></div>

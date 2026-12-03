@@ -154,10 +154,11 @@ try {
         }
     }
 
-    $productCount = (int) $server->query(
-        'SELECT COUNT(*) FROM produto WHERE id_usuario = 1'
-    )->fetchColumn();
+    $productCount = (int) $server->query('SELECT COUNT(*) FROM produto')->fetchColumn();
     if ($productCount === 0) {
+        $sellerId = (int) $server->query(
+            'SELECT id_usuario FROM usuario ORDER BY id_usuario LIMIT 1'
+        )->fetchColumn();
         $categories = [];
         foreach ($server->query('SELECT id_categoria, nome FROM categorias')->fetchAll(PDO::FETCH_ASSOC) as $category) {
             $categories[strtolower($category['nome'])] = (int) $category['id_categoria'];
@@ -179,7 +180,7 @@ try {
         );
         foreach ($products as $product) {
             $productStatement->execute([
-                1,
+                $sellerId,
                 $categories[$product[1]],
                 $product[0],
                 $product[2],

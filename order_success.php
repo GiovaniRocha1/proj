@@ -10,8 +10,9 @@ unset($_SESSION['order_success']);
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pedido confirmado | Online Store</title>
+    <title>Pedido confirmado | Feira da Lua</title>
     <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/night-market.css">
 </head>
 <body class="cart-page">
     <div id="header-placeholder"></div>
